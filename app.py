@@ -643,7 +643,6 @@ def build_report(patient, analysis, headline, actions):
 # ----------------------------------------------------------------------
 st.set_page_config(page_title="Neonatal Genetic Screening", layout="wide")
 st.title("Neonatal Genetic Disorder Screening Support System")
-st.warning("Educational prototype. Not for clinical use. Do not enter real patient data.")
 
 tab_intake, tab_risk, tab_seq, tab_result, tab_test = st.tabs(
     ["1. Intake", "2. Risk", "3. Sequence", "4. Result", "5. Test files"]
@@ -884,4 +883,3 @@ with tab_test:
         d2.download_button("Download NORMAL test file", tf[2], file_name=f"{test_disease}_normal.fasta")
 
 st.divider()
-st.caption("Educational prototype. Not for clinical use. Results must be confirmed by an accredited laboratory.")
